@@ -1,7 +1,5 @@
 #!/bin/bash
-set -e
-set -u
-set -o pipefail
+set -euo pipefail
 
 SCRIPT_DIR=$(dirname "$0")
 CONFIG_FILE="$SCRIPT_DIR/../config/sysmon.conf" # Fixed the quote!
